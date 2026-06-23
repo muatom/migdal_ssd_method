@@ -268,6 +268,22 @@
   body.mobile .loop-strip{flex-direction:column;align-items:flex-start;gap:10px;}
   body.mobile .cta-qr img{width:96px;height:96px;}
 
+  /* case-study story timeline */
+  .timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:0;flex:1 1 auto;margin-top:30px;align-content:center;}
+  .tl-step{position:relative;padding:0 28px;border-right:1px solid var(--mig-line);display:flex;flex-direction:column;gap:14px;}
+  .tl-step:first-child{border-right:none;}
+  .tl-num{width:60px;height:60px;border-radius:50%;background:var(--mig-ink);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:800;font-size:25px;}
+  .tl-step.done .tl-num{background:var(--mig-green-700);}
+  .tl-phase{font-size:18px;font-weight:700;letter-spacing:.08em;color:var(--mig-slate-400);}
+  .tl-t{font-family:var(--font-display);font-weight:700;font-size:29px;color:var(--mig-ink);line-height:1.12;}
+  .tl-t .en{direction:ltr;unicode-bidi:isolate;}
+  .tl-d{font-size:21px;color:var(--mig-slate-600);line-height:1.38;}
+  .tl-d b{color:var(--mig-ink);font-weight:700;}
+  body.mobile .timeline{grid-template-columns:1fr!important;}
+  body.mobile .tl-step{border-right:none;border-top:1px solid var(--mig-line);padding:16px 0;}
+  body.mobile .tl-num{width:46px;height:46px;font-size:21px;}
+  body.mobile .tl-t{font-size:23px;} body.mobile .tl-d{font-size:17px;}
+
   /* ===================== CHOOSER (entry screen) ===================== */
   #chooser{position:fixed;inset:0;z-index:200;direction:rtl;font-family:var(--font-body);
     display:flex;align-items:center;justify-content:center;color:#fff;overflow-y:auto;
@@ -463,23 +479,23 @@
         <div class="eyebrow">למה עכשיו</div>
         <div class="lockup"><img class="dai" src="brand/migdal-data-ai-logo.png" alt="מגדל · תחום DATA ו-AI"></div>
       </div>
-      <div class="head-block anim"><h2 class="s-title">נתנו ל-AI לבנות מחדש פלואו בנקאי רגולטורי — <span class="accent">והשאלה האמיתית הייתה שליטה</span>.</h2></div>
+      <div class="head-block anim"><h2 class="s-title">עולם הפיתוח עובר שינוי טקטוני — <span class="accent">ה-AI כבר כותב את הקוד</span>.</h2></div>
       <div class="kpi-top anim anim-2">
         <div class="kpi-fig">
-          <div class="kpi-cap">הפלואו של היום רץ על מנוע טפסים (LPS)</div>
-          <div class="kpi-base">בלי שליטה אמיתית ב-UX ובלי בסיס להרחיב — כל שינוי יקר ואיטי.</div>
+          <div class="kpi-cap">כלי AI כבר כותבים קוד פרודקשן — לא העתיד, ההווה</div>
+          <div class="kpi-base">Claude Code, Copilot ועוד — המהירות והעלות של בניית תוכנה השתנו מקצה לקצה.</div>
         </div>
         <div class="kpi-fig">
-          <div class="kpi-cap">AI יודע לבנות מחדש מהר — אבל בלי מפרט הוא ממלא את החסר בעצמו</div>
-          <div class="kpi-base">סטייה מהכוונה · החלטות שאיש לא קיבל · קוד שקשה להסביר ולתחזק.</div>
+          <div class="kpi-cap">כש-AI כותב את הקוד — צוואר-הבקבוק עובר ל<b>הכוונה</b></div>
+          <div class="kpi-base">מי שמכוון טוב יותר, בונה טוב יותר. בלי מפרט — ה-AI ממלא את החסר בעצמו.</div>
         </div>
         <div class="kpi-fig">
-          <div class="kpi-cap">בבנקאות — מהירות בלי שליטה אינה אופציה</div>
-          <div class="kpi-base">זהות · KYC/AML · תנועות כסף — חייבים עקיבות, ממשל וסקירה אנושית.</div>
+          <div class="kpi-cap">מהירות בלי שליטה = כאוס — בטח בבנקאות</div>
+          <div class="kpi-base">זהות · KYC/AML · כסף · רגולציה — חייבים עקיבות, ממשל וסקירה אנושית.</div>
         </div>
       </div>
-      <div class="kpi-outcome anim anim-3"><span class="lbl">המהות</span>
-        <span>המהירות כבר כאן. השאלה היא איך מכוונים אותה — ושומרים שליטה. זה בדיוק מה ש-SDD נותן.</span></div>
+      <div class="kpi-outcome anim anim-3"><span class="lbl">לכן — עכשיו</span>
+        <span>זה הרגע לאמץ שיטה. <b>SDD</b> היא הדיסציפלינה שהופכת את השינוי הזה ליתרון — מהירות עם שליטה. (ובמגדל? הפלואו שלנו רץ על מנוע ישן — עכשיו אפשר לבנות מחדש מהר ובבטחה.)</span></div>
       <div class="footer"><span class="seg">למה עכשיו</span><span>חטיבת הטכנולוגיה · SDD</span></div>
     </div>
   </section>
@@ -505,7 +521,26 @@
     </div>
   </section>
 
-  <!-- ============ 4 · WHAT IS SDD ============ -->
+  <!-- ============ 4 · CASE: STORY / TIMELINE (new) ============ -->
+  <section class="slide">
+    <div class="frame">
+      <div class="topbar">
+        <div class="eyebrow">קייס סטדי · הסיפור</div>
+        <div class="lockup"><img class="dai" src="brand/migdal-data-ai-logo.png" alt="מגדל · תחום DATA ו-AI"></div>
+      </div>
+      <div class="head-block anim"><h2 class="s-title">איך הפיילוט נולד — <span class="accent">והתנהל, מקצה לקצה</span>.</h2></div>
+      <div class="timeline anim anim-2">
+        <div class="tl-step"><div class="tl-num">1</div><div class="tl-phase">ההחלטה</div><div class="tl-t">לבחור פרוסה ולהוכיח</div><div class="tl-d">ה-POC הראשון ל-SDD בחטיבה. בחרנו את פלואו ההצטרפות (שרץ על LPS), <b>פרוסה צרה במכוון</b> — לקוח לא-מזוהה, שירותים קיימים.</div></div>
+        <div class="tl-step"><div class="tl-num">2</div><div class="tl-phase">Constitution</div><div class="tl-t">להניח הקשר לפני מפרט</div><div class="tl-d">אבטחת מידע, mission, עקרונות, roadmap — <b>כל בעל-עניין והחלק שלו</b>, לפני שורת מפרט אחת.</div></div>
+        <div class="tl-step"><div class="tl-num">3</div><div class="tl-phase">מפרטים</div><div class="tl-t">ספק-ספק, בסקירה</div><div class="tl-d">פירוק ל-User Stories → ספק לכל אחד (3 מסמכים). <b>16 מפרטים</b> נכתבו מול לוחות הפיגמה החיים — כל החלטה תועדה ב-CHANGELOG.</div></div>
+        <div class="tl-step done"><div class="tl-num">4</div><div class="tl-phase">התוצאה</div><div class="tl-t">בסיס חי, ב~3 שבועות</div><div class="tl-d">Constitution + 16 מפרטים + דשבורד מוכנות — <b>~3 שבועות</b> (מול הערכת חודשיים+). זרע מוכן לאפיקים 2–3.</div></div>
+      </div>
+      <div class="sowhat-bar anim anim-4"><span class="lbl">לאורך כל הדרך:</span><span>הובלה של <b>מנהלי-מוצר AI</b>, סקירה אנושית בכל שלב, וצעדים קטנים — <b>ארכיטקט, לא מנהל עבודה</b>.</span></div>
+      <div class="footer"><span class="seg">קייס סטדי · הסיפור</span><span>חטיבת הטכנולוגיה · SDD</span></div>
+    </div>
+  </section>
+
+  <!-- ============ 5 · WHAT IS SDD ============ -->
   <section class="slide">
     <div class="frame">
       <div class="topbar">
@@ -855,7 +890,7 @@
 
 <div id="hud">
   <span class="nv" id="prev">‹</span>
-  <span><b id="cur">1</b> / <span id="tot">16</span></span>
+  <span><b id="cur">1</b> / <span id="tot">17</span></span>
   <span class="nv" id="next">›</span>
   <span class="nv" id="home" title="החלפת תצוגה">⌂</span>
 </div>
