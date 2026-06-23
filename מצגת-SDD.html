@@ -280,7 +280,8 @@
 
   body.mobile .cover{position:relative;inset:auto;min-height:100%;background:#0b0b2c;}
   body.mobile .cover-inner{position:relative;inset:auto;min-height:100%;padding:56px 24px 48px;box-sizing:border-box;}
-  body.mobile .cover-peak{display:none;}
+  .cover-mark{position:absolute;left:130px;top:50%;transform:translateY(-50%);height:340px;width:auto;filter:brightness(0) invert(1);opacity:.9;z-index:0;}
+  body.mobile .cover-peak,body.mobile .cover-mark{display:none;}
   body.mobile .cover-logo{height:38px;}
   body.mobile .cover-title{font-size:46px;}
   body.mobile .cover-exec{font-size:21px;margin-top:18px;}
@@ -404,17 +405,8 @@
   <section class="slide cover-slide">
     <div class="cover">
       <div class="cover-bg"></div>
-      <svg class="cover-peak" viewBox="0 0 520 600" fill="none" aria-hidden="true">
-        <defs><linearGradient id="pk" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="#a2eb9a"/><stop offset="0.5" stop-color="#7fc9d6"/><stop offset="1" stop-color="#3d65e3"/>
-        </linearGradient></defs>
-        <g stroke="url(#pk)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
-          <path d="M224 144 L260 80 L296 144"/><path d="M188 208 L260 144 L332 208" stroke-opacity="0.9"/>
-          <path d="M152 272 L260 208 L368 272" stroke-opacity="0.78"/><path d="M116 336 L260 272 L404 336" stroke-opacity="0.62"/>
-          <path d="M80 400 L260 336 L440 400" stroke-opacity="0.46"/><path d="M44 464 L260 400 L476 464" stroke-opacity="0.32"/>
-          <path d="M8 528 L260 464 L512 528" stroke-opacity="0.2"/>
-        </g><circle cx="260" cy="80" r="9" fill="#a2eb9a"/>
-      </svg>
+      <img class="cover-mark" src="brand/migdal-tower.png" alt="">
+
       <div class="cover-inner">
         <img class="cover-logo" src="brand/migdal-logo.png" alt="Migdal">
         <div class="cover-mid">

@@ -1,0 +1,17 @@
+epic1-gemel-sdd/
+├── CLAUDE.md                  # מדריך תפעולי (process)
+├── Constitution/              # ההקשר היציב — נקרא ראשון
+│   ├── guardrails.md          # אבטחת מידע — הסמכות העליונה
+│   ├── principles.md          # 11 עקרונות-על (מוצר/ממשל)
+│   ├── mission.md             # כוונת המוצר, scope, KPI
+│   ├── tech-stack.md          # ארכיטקטורה/סטאק (TODO — הנדסה)
+│   ├── contracts.md           # ממשקי שירותים (TODO — הנדסה)
+│   └── roadmap.md             # מפת הספקים, גלי בנייה, סטטוס
+├── Specs/                     # ספק אחד לכל User Story עסקי
+│   ├── 01-entry/ … 17-animations/
+│   │   ├── specification.md    # PM — מה ולמה
+│   │   ├── implementation.md   # מאפיין+הנדסה — איך
+│   │   └── validation.md       # PM+QA — הוכחה
+├── STATUS.md                  # דשבורד מוכנות (אגרגציה)
+├── CHANGELOG.md               # יומן החלטות חי
+└── reference/                 # מפות פלואו, crosswalks

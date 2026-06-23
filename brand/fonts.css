@@ -1,0 +1,34 @@
+/* ============================================================
+   MIGDAL DESIGN SYSTEM — Brand Font (single source of truth)
+   ------------------------------------------------------------
+   Migdal RagSans — the real brand face, self-hosted in fonts/.
+   Four supplied weights mapped across the numeric range so body
+   (400) renders Light and headings (700) render Bold; Black (900)
+   is reserved for big display moments.
+
+   This is the ONLY place @font-face for "Migdal RagSans" is declared.
+   Both colors_and_type.css (root) and apex/colors_and_type.css @import
+   this file, so the faces are never declared twice / shadowed.
+
+   url() is relative to THIS stylesheet (project root → fonts/…).
+   ============================================================ */
+@font-face {
+  font-family: "Migdal RagSans";
+  src: url("fonts/1_Migdal_RagSans-ExtraLight.otf") format("opentype");
+  font-weight: 100 275; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Migdal RagSans";
+  src: url("fonts/1_Migdal_RagSans-Light.otf") format("opentype");
+  font-weight: 300 450; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Migdal RagSans";
+  src: url("fonts/1_Migdal_RagSans-Bold.otf") format("opentype");
+  font-weight: 500 800; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Migdal RagSans";
+  src: url("fonts/1_Migdal_RagSans-Black.otf") format("opentype");
+  font-weight: 850 1000; font-style: normal; font-display: swap;
+}
