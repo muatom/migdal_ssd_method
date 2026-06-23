@@ -232,6 +232,41 @@
   .tree-feat{padding:30px 34px;}
   .tree2{font-family:var(--font-mono);direction:ltr;text-align:left;font-size:22px;line-height:1.55;margin:0;white-space:pre;color:#eef1fb;}
   .tree2 .fold{color:#a2eb9a;font-weight:700;} .tree2 .c{color:#8a93b8;}
+  .repo-link{margin-top:14px;font-size:21px;color:var(--mig-blue);font-weight:700;}
+  .repo-link a{color:var(--mig-blue);text-decoration:none;border-bottom:2px solid var(--mig-green);}
+
+  /* logic-of-the-method slide */
+  .logic{display:grid;grid-template-columns:1fr 1fr;gap:24px;flex:1 1 auto;margin-top:26px;align-content:center;}
+  .logic-card{background:#fff;border:1px solid var(--mig-line-soft);border-radius:18px;box-shadow:0 12px 30px rgba(2,1,64,.06);padding:26px 30px;border-right:5px solid var(--mig-blue);}
+  .logic-card.c2{border-right-color:var(--mig-green-700);} .logic-card.c3{border-right-color:var(--mig-ink-2);} .logic-card.c4{border-right-color:var(--mig-slate-600);}
+  .logic-q{font-family:var(--font-display);font-weight:800;font-size:29px;color:var(--mig-ink);margin-bottom:8px;}
+  .logic-a{font-size:23px;line-height:1.4;color:var(--mig-slate-600);}
+  .logic-a b{color:var(--mig-ink);font-weight:700;}
+
+  /* on-ramp slide */
+  .onramp{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:24px;}
+  .lane{border-top:4px solid var(--mig-blue);padding-top:20px;display:flex;flex-direction:column;gap:10px;}
+  .lane.l2{border-top-color:var(--mig-slate-600);} .lane.l3{border-top-color:var(--mig-green-700);}
+  .lane .rname{font-family:var(--font-display);font-weight:800;font-size:26px;color:var(--mig-ink);}
+  .lane .ldoc{font-family:var(--font-mono);direction:ltr;align-self:flex-start;font-size:17px;color:var(--mig-blue);background:var(--mig-mist);border:1px solid var(--mig-line-soft);border-radius:8px;padding:4px 10px;}
+  .lane .ld{font-size:21px;color:var(--mig-slate-600);line-height:1.34;}
+  .lane .ld b{color:var(--mig-ink);}
+  .loop-strip{margin-top:24px;background:var(--mig-ink);color:#fff;border-radius:16px;padding:22px 30px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;}
+  .loop-strip .lbl{color:#a2eb9a;font-weight:800;white-space:nowrap;}
+  .loop-strip .steps{display:flex;gap:12px;flex-wrap:wrap;font-size:22px;align-items:center;}
+  .loop-strip .steps .sep{color:#7fa0ff;font-weight:700;}
+  .wiifm{margin-top:18px;font-size:23px;color:var(--mig-ink);}
+  .wiifm b{color:var(--mig-blue);font-weight:800;}
+
+  /* QR on CTA */
+  .cta-qr{display:flex;align-items:center;gap:16px;margin-top:26px;}
+  .cta-qr img{width:118px;height:118px;border-radius:12px;background:#fff;padding:8px;}
+  .cta-qr .qt{font-size:21px;color:rgba(255,255,255,.88);line-height:1.35;}
+  .cta-qr .qt b{color:#a2eb9a;font-weight:800;}
+  .cta-qr .qt .en{direction:ltr;unicode-bidi:isolate;font-size:17px;color:rgba(255,255,255,.6);}
+  body.mobile .logic,body.mobile .onramp{grid-template-columns:1fr!important;}
+  body.mobile .loop-strip{flex-direction:column;align-items:flex-start;gap:10px;}
+  body.mobile .cta-qr img{width:96px;height:96px;}
 
   /* ===================== CHOOSER (entry screen) ===================== */
   #chooser{position:fixed;inset:0;z-index:200;direction:rtl;font-family:var(--font-body);
@@ -411,7 +446,7 @@
           <div class="cover-eyebrow">חטיבת הטכנולוגיה</div>
           <h1 class="cover-title"><span class="en">SDD</span></h1>
           <p class="cover-exec"><span class="en" dir="ltr">Spec-Driven Development</span> · פיתוח מונחה-מפרט</p>
-          <div class="cover-tag"><span class="bar"></span><span>לבנות מהר עם AI, ולכוון בדיוק · הפיילוט הראשון: קופת גמל להשקעה (אפיק 1)</span></div>
+          <div class="cover-tag"><span class="bar"></span><span>פלואו בנקאי רגולטורי שלם, מאופיין מ-spec ונבנה ב-AI ב~3 שבועות · הפיילוט הראשון: קופת גמל להשקעה (אפיק 1)</span></div>
         </div>
         <div class="cover-foot">
           <span>חטיבת הטכנולוגיה · ה-POC הראשון ל-SDD</span>
@@ -428,19 +463,19 @@
         <div class="eyebrow">למה עכשיו</div>
         <div class="lockup"><img class="dai" src="brand/migdal-data-ai-logo.png" alt="מגדל · תחום DATA ו-AI"></div>
       </div>
-      <div class="head-block anim"><h2 class="s-title">המהירות של AI כבר כאן — צוואר-הבקבוק עבר ל<span class="accent">הכוונה ולשליטה</span>.</h2></div>
+      <div class="head-block anim"><h2 class="s-title">נתנו ל-AI לבנות מחדש פלואו בנקאי רגולטורי — <span class="accent">והשאלה האמיתית הייתה שליטה</span>.</h2></div>
       <div class="kpi-top anim anim-2">
         <div class="kpi-fig">
-          <div class="kpi-cap">בנייה ב-AI הפכה מהירה וזולה</div>
-          <div class="kpi-base">הקוד כבר לא צוואר-הבקבוק — אפשר לייצר הרבה, מהר.</div>
+          <div class="kpi-cap">הפלואו של היום רץ על מנוע טפסים (LPS)</div>
+          <div class="kpi-base">בלי שליטה אמיתית ב-UX ובלי בסיס להרחיב — כל שינוי יקר ואיטי.</div>
         </div>
         <div class="kpi-fig">
-          <div class="kpi-cap">בלי מפרט — הסוכן ממלא את החסר בעצמו</div>
+          <div class="kpi-cap">AI יודע לבנות מחדש מהר — אבל בלי מפרט הוא ממלא את החסר בעצמו</div>
           <div class="kpi-base">סטייה מהכוונה · החלטות שאיש לא קיבל · קוד שקשה להסביר ולתחזק.</div>
         </div>
         <div class="kpi-fig">
-          <div class="kpi-cap">ההכוונה והשליטה הן האתגר האמיתי</div>
-          <div class="kpi-base">מי מגדיר מה לבנות · איך מאמתים · ומי סוקר — זה מה ש-SDD פותר.</div>
+          <div class="kpi-cap">בבנקאות — מהירות בלי שליטה אינה אופציה</div>
+          <div class="kpi-base">זהות · KYC/AML · תנועות כסף — חייבים עקיבות, ממשל וסקירה אנושית.</div>
         </div>
       </div>
       <div class="kpi-outcome anim anim-3"><span class="lbl">המהות</span>
@@ -449,7 +484,28 @@
     </div>
   </section>
 
-  <!-- ============ 3 · WHAT IS SDD ============ -->
+  <!-- ============ 3 · CASE: FLOW (proof, moved up) ============ -->
+  <section class="slide">
+    <div class="frame">
+      <div class="topbar">
+        <div class="eyebrow">מה שבנינו</div>
+        <div class="lockup"><img class="dai" src="brand/migdal-data-ai-logo.png" alt="מגדל · תחום DATA ו-AI"></div>
+      </div>
+      <div class="head-block anim"><h2 class="s-title">פלואו הצטרפות רגולטורי שלם, בן 5 שלבים — <span class="accent">מאופיין מ-spec ונבנה ב-AI, מקצה לקצה</span>.</h2></div>
+      <div class="stepper anim anim-2">
+        <div class="stp"><div class="n">1</div><div class="t">פרטים אישיים<br>(זיהוי)</div></div>
+        <div class="stp"><div class="n">2</div><div class="t">סכום ובחירת<br>מסלולים</div></div>
+        <div class="stp"><div class="n">3</div><div class="t">היכרות פיננסית<br>(KYC)</div></div>
+        <div class="stp"><div class="n">4</div><div class="t">פרטי חשבון<br>וסוג העברה</div></div>
+        <div class="stp"><div class="n">5</div><div class="t">העלאת<br>מסמכים</div></div>
+      </div>
+      <div class="hero-wrap anim anim-3"><img src="assets/hero-flow-strip.png" alt="מסכי הפלואו"></div>
+      <div class="scope anim anim-4">מסכים אמיתיים · סיכום והצלחה · פליטה ל-back-office (XML) זהה להיום + 3 מסמכי PDF. <b>בפועל: ~3 שבועות, אותו צוות, על שירותים קיימים.</b> <span style="opacity:.75">מחוץ לתחום באפיק 1: משרד הפנים והו"ק אוטומטית, MDM, חתימה דיגיטלית.</span></div>
+      <div class="footer"><span class="seg">מה שבנינו</span><span>חטיבת הטכנולוגיה · SDD</span></div>
+    </div>
+  </section>
+
+  <!-- ============ 4 · WHAT IS SDD ============ -->
   <section class="slide">
     <div class="frame">
       <div class="topbar">
@@ -464,7 +520,7 @@
         <div class="bm-box muscle"><div class="bm-k">השריר</div><div class="bm-t">הסוכן · AI</div>
           <div class="bm-d">מממש את המפרט · context נקי לכל משימה · תחת סקירה אנושית של כל diff.</div></div>
       </div>
-      <div class="cite anim anim-3">מבוסס על מתודולוגיה מוכרת — <b>GitHub Spec Kit</b> · קורס <b>DeepLearning.AI × JetBrains</b>. "המפרט הוא המוח, הסוכן הוא השריר."</div>
+      <div class="cite anim anim-3">מבוסס על מתודולוגיה מוכרת (<b>GitHub Spec Kit</b> · קורס <b>DeepLearning.AI × JetBrains</b>) — ומה <b>שאנחנו</b> הוספנו: שכבת <b>Constitution</b>, בעלים לכל מסמך, ואבטחת-מידע בראש.</div>
       <div class="footer"><span class="seg">מהו SDD</span><span>חטיבת הטכנולוגיה · SDD</span></div>
     </div>
   </section>
@@ -480,7 +536,7 @@
       <div class="pipeline anim anim-2">
         <div class="pl-step"><div class="pl-num">01</div><div class="pl-name">Constitution<br><span style="font-size:22px;font-weight:400">הקשר יציב</span></div><div class="pl-desc">אבטחת מידע · עקרונות · מוצר · טכנולוגיה · roadmap</div></div>
         <div class="pl-step"><div class="pl-num">02</div><div class="pl-name">Specify<br><span style="font-size:22px;font-weight:400">מה / למה</span></div><div class="pl-desc">מפרט לכל User Story עסקי — דרישות, edge cases, קריטריוני קבלה</div></div>
-        <div class="pl-step"><div class="pl-num">03</div><div class="pl-name">Plan + Tasks<br><span style="font-size:22px;font-weight:400">איך</span></div><div class="pl-desc">תכנון טכני ופירוק למשימות קטנות (מאפיין + הנדסה)</div></div>
+        <div class="pl-step"><div class="pl-num">03</div><div class="pl-name">Plan + Tasks<br><span style="font-size:22px;font-weight:400">איך</span></div><div class="pl-desc">תכנון טכני ופירוק — נכתב בתוך <b>implementation.md</b> (מאפיין + הנדסה)</div></div>
         <div class="pl-step"><div class="pl-num">04</div><div class="pl-name">Implement<br><span style="font-size:22px;font-weight:400">בנייה</span></div><div class="pl-desc">הסוכן / המפתח בונה מהמפרט המוסכם</div></div>
         <div class="pl-step"><div class="pl-num">05</div><div class="pl-name">Validate<br><span style="font-size:22px;font-weight:400">הוכחה</span></div><div class="pl-desc">בדיקה מול קריטריוני הקבלה → חזרה למפרט</div></div>
       </div>
@@ -573,11 +629,31 @@
         </div>
       </div>
       <div class="sowhat-bar anim anim-4"><span class="lbl">מה זה אומר עבורנו:</span><span>מסכימים על ה-specification <b>לפני</b> שבונים את ה-implementation — שנשאר כמעט-ריק עד שבעל-התפקיד הטכני כותב אותו. לא ממציאים עיצוב טכני.</span></div>
+      <div class="repo-link anim anim-4">חקור את הריפו האמיתי, חי ⟶ <a href="https://muatom.github.io/migdal_ssd_method/repo.html">muatom.github.io/migdal_ssd_method</a></div>
       <div class="footer"><span class="seg">מבנה הריפו</span><span>חטיבת הטכנולוגיה · SDD</span></div>
     </div>
   </section>
 
-  <!-- ============ 8 · TOOLING + PRINCIPLES ============ -->
+  <!-- ============ 9 · LOGIC OF THE METHOD (new) ============ -->
+  <section class="slide">
+    <div class="frame">
+      <div class="topbar">
+        <div class="eyebrow">ההיגיון של השיטה</div>
+        <div class="lockup"><img class="dai" src="brand/migdal-data-ai-logo.png" alt="מגדל · תחום DATA ו-AI"></div>
+      </div>
+      <div class="head-block anim"><h2 class="s-title">כל חלק במבנה פותר בעיה אמיתית של עבודה עם AI — <span class="accent">ולכן זו הדרך</span>.</h2></div>
+      <div class="logic">
+        <div class="logic-card anim anim-2"><div class="logic-q">למה Constitution קודם?</div><div class="logic-a">כדי שכל אדם וכל סוכן יתחילו מ<b>אותו הקשר יציב</b>. אבטחת-מידע בראש = ציות מובְנה, לא טלאי בסוף.</div></div>
+        <div class="logic-card c2 anim anim-2"><div class="logic-q">למה שלושה מסמכים נפרדים?</div><div class="logic-a">להפריד <b>מה/למה</b> (מוצר) מ-<b>איך</b> (הנדסה) מ-<b>הוכחה</b> (QA) — ולהסכים על הכוונה <b>לפני</b> שבונים.</div></div>
+        <div class="logic-card c3 anim anim-3"><div class="logic-q">למה בעלים לכל שכבה?</div><div class="logic-a">אחריות חד-משמעית. אף אחד לא ממציא את התחום של האחר — וההחלטות מתקבלות במקום הנכון.</div></div>
+        <div class="logic-card c4 anim anim-3"><div class="logic-q">למה ריפו אחד + contracts?</div><div class="logic-a"><b>מקור-אמת יחיד</b>. הסוכן לא מנחש ממשקים — הוא קורא אותם; וכל שינוי גלוי, נסקר ומתועד.</div></div>
+      </div>
+      <div class="sowhat-bar anim anim-4"><span class="lbl">בשורה התחתונה:</span><span>אין כאן בחירה שרירותית — כל מרכיב נועד לתת <b>מהירות עם שליטה</b> בקנה מידה. זו הדרך שבה נעבוד.</span></div>
+      <div class="footer"><span class="seg">ההיגיון של השיטה</span><span>חטיבת הטכנולוגיה · SDD</span></div>
+    </div>
+  </section>
+
+  <!-- ============ 10 · TOOLING + PRINCIPLES ============ -->
   <section class="slide">
     <div class="frame">
       <div class="topbar">
@@ -588,9 +664,9 @@
       <div class="tp">
         <div class="tp-col anim anim-2">
           <h3>הכלי: Claude Code + skills</h3>
-          <p class="sub">כל בעל-עניין עובד ב-<b>Claude Code</b> עם <b>skills ייעודיים</b> שמייצרים <b>טמפלייט מובנה</b> לכל מסמך md שבאחריותו — אף אחד לא מתחיל מדף ריק.</p>
+          <p class="sub">כל בעל-עניין עובד ב-<b>Claude Code</b> עם <b>skills</b> שמייצרים <b>טמפלייט מובנה</b> למסמך — <b>הדרך הסלולה</b>: פחות עבודה, לא יותר. אף אחד לא מתחיל מדף ריק.</p>
           <ul>
-            <li>skill לכל סוג מסמך — מייצר את התבנית הריקה עם כל הסעיפים הנדרשים.</li>
+            <li>היום: <b>migdal-prd</b> ו-<b>spec-writer</b>; היעד — תבנית ל<b>כל</b> סוג מסמך, עם כל הסעיפים הנדרשים.</li>
             <li>הטמפלייט אוכף <b>מבנה אחיד</b> (בעיה · דרישות · קריטריוני קבלה · …) — עקביות בין כל הספקים.</li>
             <li>הסוכן יושב על אותו <b>ריפו משותף</b> — קורא Constitution + ספק, ומייצר/ממלא לפי התבנית.</li>
           </ul>
@@ -611,28 +687,7 @@
     </div>
   </section>
 
-  <!-- ============ 9 · CASE: FLOW ============ -->
-  <section class="slide">
-    <div class="frame">
-      <div class="topbar">
-        <div class="eyebrow">קייס סטדי · הפלואו</div>
-        <div class="lockup"><img class="dai" src="brand/migdal-data-ai-logo.png" alt="מגדל · תחום DATA ו-AI"></div>
-      </div>
-      <div class="head-block anim"><h2 class="s-title">הפיילוט: בנייה מחדש של פלואו ההצטרפות — <span class="accent">בתאימות מלאה, על שירותים קיימים</span>.</h2></div>
-      <div class="stepper anim anim-2">
-        <div class="stp"><div class="n">1</div><div class="t">פרטים אישיים<br>(זיהוי)</div></div>
-        <div class="stp"><div class="n">2</div><div class="t">סכום ובחירת<br>מסלולים</div></div>
-        <div class="stp"><div class="n">3</div><div class="t">היכרות פיננסית<br>(KYC)</div></div>
-        <div class="stp"><div class="n">4</div><div class="t">פרטי חשבון<br>וסוג העברה</div></div>
-        <div class="stp"><div class="n">5</div><div class="t">העלאת<br>מסמכים</div></div>
-      </div>
-      <div class="hero-wrap anim anim-3"><img src="assets/hero-flow-strip.png" alt="מסכי הפלואו"></div>
-      <div class="scope anim anim-4"><b>אפיק 1</b> = לקוח חדש לא-מזוהה · פרוסה צרה במכוון (~3 שבועות) שמוכיחה את השיטה ומשמשת בסיס לאפיקים 2–3. <b>מחוץ לתחום:</b> משרד הפנים והו"ק אוטומטית (אפיק 3) · לקוח מזוהה/MDM (אפיק 2) · חתימה דיגיטלית.</div>
-      <div class="footer"><span class="seg">קייס סטדי · הפלואו</span><span>חטיבת הטכנולוגיה · SDD</span></div>
-    </div>
-  </section>
-
-  <!-- ============ 9 · SPEC -> SCREEN ============ -->
+  <!-- ============ SPEC -> SCREEN ============ -->
   <section class="slide">
     <div class="frame">
       <div class="topbar">
@@ -673,7 +728,7 @@
       </div>
       <div class="head-block anim"><h2 class="s-title">כל אי-ודאות גלויה, בבעלות-בשם ומתוארכת — <span class="accent">לפני שורת קוד בייצור</span>.</h2></div>
       <div class="lanes anim anim-2">
-        <p class="lane-note"><b>16 / 17</b> ה-specifications כתובים · <b>implementation = TBD</b> (ממתין לבעל-התפקיד הטכני)</p>
+        <p class="lane-note"><b>17 תיקיות ספק · 16 מפרטים כתובים</b> (17-animations — placeholder של PM) · <b>implementation = TBD</b> (ממתין לבעל-התפקיד הטכני)</p>
         <table class="tbl">
           <thead><tr><th>מצב</th><th>ספקים</th><th>בעלים</th></tr></thead>
           <tbody>
@@ -697,23 +752,23 @@
         <div class="eyebrow">התוצאה</div>
         <div class="lockup"><img class="dai" src="brand/migdal-data-ai-logo.png" alt="מגדל · תחום DATA ו-AI"></div>
       </div>
-      <div class="head-block anim"><h2 class="s-title">אותו צוות, אותם שירותים — <span class="accent">קיצור של מעל 60%</span> במשך הפיתוח.</h2></div>
+      <div class="head-block anim"><h2 class="s-title">אותו צוות, אותם שירותים — <span class="accent">מ-חודשיים+ ל~3 שבועות</span>.</h2></div>
       <div class="result-grid">
         <div class="stat-card anim anim-2">
-          <div class="pre">קיצור של</div>
-          <div class="big">60%+</div>
-          <div class="post">במשך הפיתוח מקצה-לקצה</div>
+          <div class="pre">הערכת צוות הפיתוח</div>
+          <div class="big">60–70%</div>
+          <div class="post">פחות זמן פיתוח</div>
         </div>
         <div class="result-left">
           <div class="soft-card anim anim-2" style="padding:42px 46px">
             <div class="barcmp">
-              <div class="row"><div class="lab">פיתוח מסורתי</div><div class="track"><div class="fill trad"></div></div></div>
-              <div class="row"><div class="lab">SDD</div><div class="track"><div class="fill sdd"><span class="t">פחות מ–40% מהזמן</span></div></div></div>
+              <div class="row"><div class="lab">ללא SDD <span style="font-size:18px;color:var(--mig-slate-400)">(הערכה)</span></div><div class="track"><div class="fill trad"><span class="t">חודשיים+</span></div></div></div>
+              <div class="row"><div class="lab">עם SDD <span style="font-size:18px;color:var(--mig-green-700)">(בפועל)</span></div><div class="track"><div class="fill sdd"><span class="t">~3 שבועות</span></div></div></div>
             </div>
           </div>
           <ul class="result-bullets anim anim-3">
+            <li><b>הבסיס:</b> צוות הפיתוח העריך שללא SDD + Claude Code הפלואו היה לוקח <b>חודשיים+</b> — בפועל <b>~3 שבועות</b>.</li>
             <li>מחלוקות ואי-ודאויות נסגרות על <b>טקסט-מפרט זול</b> — לא על קוד יקר.</li>
-            <li><b>ממשל ועקיבות מובְנים</b> — guardrails-first, KYC/AML ונגישות עקיבים מקצה לקצה.</li>
             <li><b>Constitution ומפת הבעלות בני-שימוש-חוזר</b> — אפיקים 2–3 בלי כתיבה-מחדש.</li>
           </ul>
         </div>
@@ -753,7 +808,27 @@
     </div>
   </section>
 
-  <!-- ============ 14 · CTA ============ -->
+  <!-- ============ 15 · ON-RAMP (new) ============ -->
+  <section class="slide">
+    <div class="frame">
+      <div class="topbar">
+        <div class="eyebrow">איך מתחילים</div>
+        <div class="lockup"><img class="dai" src="brand/migdal-data-ai-logo.png" alt="מגדל · תחום DATA ו-AI"></div>
+      </div>
+      <div class="head-block anim"><h2 class="s-title">איך זה נראה אצלך — <span class="accent">ביום שני בבוקר</span>.</h2></div>
+      <div class="onramp anim anim-2">
+        <div class="lane"><div class="rname">מנהל מוצר</div><span class="ldoc">specification.md</span><div class="ld">פותח Claude Code, מריץ את ה-skill, ומנסח <b>מה ולמה</b> + קריטריוני קבלה. הקריטריונים שלך <b>מניעים את הבנייה ואת הבדיקות</b>.</div></div>
+        <div class="lane l2"><div class="rname">מאפיין + הנדסה</div><span class="ldoc">implementation.md</span><div class="ld">לא דף ריק — ה-skill שולף תבנית. ממלא את ה<b>איך</b>, וקורא ממשקים מ-contracts (לא ממציא).</div></div>
+        <div class="lane l3"><div class="rname">QA</div><span class="ldoc">validation.md</span><div class="ld">הבדיקות <b>נגזרות מראש</b> מקריטריוני הקבלה — לא ממתינות לסוף.</div></div>
+      </div>
+      <div class="loop-strip anim anim-3"><span class="lbl">הלולאה היומית</span>
+        <span class="steps"><span>/clear</span><span class="sep">→</span><span>טען Constitution + ספק אחד</span><span class="sep">→</span><span>הסוכן מנסח</span><span class="sep">→</span><span>סקור את ה-diff וקומיט</span></span></div>
+      <div class="wiifm anim anim-4"><b>מה יוצא לך מזה:</b> פחות עבודה שחורה, פחות דף-ריק, ופחות rework — <b>הדרך הסלולה</b> לעבוד עם AI בביטחון.</div>
+      <div class="footer"><span class="seg">איך מתחילים</span><span>חטיבת הטכנולוגיה · SDD</span></div>
+    </div>
+  </section>
+
+  <!-- ============ 16 · CTA ============ -->
   <section class="slide">
     <div class="dark-frame">
       <div class="topbar">
@@ -768,10 +843,10 @@
       </div>
       <div class="close-tags anim anim-5">
         <span class="close-tag">Constitution חי · guardrails בבעלות אבטחת מידע</span>
-        <span class="close-tag">17 תיקיות ספק</span>
-        <span class="close-tag">16 מפרטים מול לוחות הפיגמה</span>
+        <span class="close-tag">17 תיקיות ספק · 16 מפרטים כתובים</span>
         <span class="close-tag">דשבורד מוכנות עם בעלים ותאריכים</span>
       </div>
+      <div class="cta-qr anim anim-5"><img src="assets/qr-repo.png" alt="QR"><div class="qt">סרקו וחקרו את <b>הריפו החי</b> — Constitution + כל המפרטים<br><span class="en">muatom.github.io/migdal_ssd_method</span></div></div>
       <div class="footer"><span class="seg">מבוסס על קורס Spec-Driven Development with AI Coding Agents · DeepLearning.AI × JetBrains</span><span>חטיבת הטכנולוגיה · SDD</span></div>
     </div>
   </section>
@@ -780,7 +855,7 @@
 
 <div id="hud">
   <span class="nv" id="prev">‹</span>
-  <span><b id="cur">1</b> / <span id="tot">14</span></span>
+  <span><b id="cur">1</b> / <span id="tot">16</span></span>
   <span class="nv" id="next">›</span>
   <span class="nv" id="home" title="החלפת תצוגה">⌂</span>
 </div>
